@@ -2,7 +2,6 @@ User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: https://www.strongermecanica.com.br/sitemap.xml
-
+Sitemap: https://strongermecanica.com.br/sitemap.xml
 # Stronger Mecânica e Peças - Specialists in Agricultural Machinery
 # Allow all search engines to crawl our content
